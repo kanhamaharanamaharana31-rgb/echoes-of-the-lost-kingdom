@@ -1,0 +1,6 @@
+{
+  "name": "Echoes of the Lost Kingdom",
+  "description": "A 3D third-person open-world adventure game featuring four distinct realms, survival crafting, combat, puzzles, and story missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
